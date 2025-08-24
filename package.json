@@ -1,0 +1,48 @@
+{
+  "name": "formula1-team-engineer-tool",
+  "version": "1.0.0",
+  "description": "A comprehensive tool for Formula 1 team engineers to manage car performance and pit strategies with immersive 3D visualizations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@types/three": "^0.160.0",
+    "chart.js": "^4.5.0",
+    "gsap": "^3.12.2",
+    "svelte": "^5.0.0",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "^3.0.0",
+    "@sveltejs/vite-plugin-svelte": "^4.0.4",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.45.0",
+    "eslint-plugin-svelte": "^2.35.1",
+    "postcss": "^8.4.32",
+    "prettier": "^3.0.3",
+    "prettier-plugin-svelte": "^3.1.0",
+    "svelte-check": "^3.6.0",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.3"
+  },
+  "keywords": [
+    "formula1",
+    "f1",
+    "racing",
+    "team-engineer",
+    "pit-strategy",
+    "car-management",
+    "threejs",
+    "svelte",
+    "ferrari",
+    "3d-visualization"
+  ],
+  "author": "F1 Team Engineer",
+  "license": "MIT"
+}
